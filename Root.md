@@ -89,7 +89,7 @@
 | 11.3.2.3.2    | `fastboot -i 0x1949 flash boot resources\kernels\113232-boot.img` |
 | 11.3.2.4      | `fastboot -i 0x1949 flash boot resources\kernels\11324-boot.img` |
 
-* Enter one final command
+* Enter one final command *unless your FireOS version is **11.3.1.0***
         
 `fastboot -i 0x1949 continue`
 
