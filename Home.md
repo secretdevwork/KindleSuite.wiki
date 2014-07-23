@@ -7,6 +7,7 @@ All of these guides require ADB to function. The easiest way to get ADB up and r
 KindleSuite is a tool suite designed to collect all of the tools available for developing and modifying the 2013 Amazon Kindle Fire HD (7").
 
 KindleSuite includes the following features:
+
 * Root
 * Factory Restore
 * Backup&Restore /Data
@@ -15,4 +16,4 @@ KindleSuite includes the following features:
 
 [**Download KS3**](http://dl.kfsowi.com/kindlesuite/KindleSuite.zip)
 
-Find more info at https://plus.google.com/communities/115612726860884592519
+Find more info on [Google+](https://plus.google.com/communities/115612726860884592519)
