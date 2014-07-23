@@ -1,9 +1,13 @@
 #Factory Restoring the KFSOWI
+
 ***
+
 ####Required Files
 * [Android platform-tools](http://forum.xda-developers.com/showthread.php?t=2588979)
 * [Amazon Kindle Factory Image](https://s3.amazonaws.com/kindle-fire-updates/update-kindle-11.3.2.4_user_324002520.bin)
+
 ***
+
 ######Part One
 
 * Download **Amazon Kindle Factory Image** to your destop and rename file to **update.zip**
