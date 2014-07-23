@@ -77,6 +77,8 @@
 * verify your Kindle is back in **fastboot** mode by entering
 
     `fastboot -i 0x1949 devices`
+
+     * If you get no serial number,unplug the Kindle, hold the power button until the screen powers off, then plug back into the **fastboot** cable
 * enter the following command depending on your FireOS Version.
 
 | FireOS Version | Command           |
