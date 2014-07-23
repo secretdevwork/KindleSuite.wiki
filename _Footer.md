@@ -1,1 +1,1 @@
-(c)2014 KFSOWI MODDING TEAM   ---   www.kfsowi.com
+(c)2014 KFSOWI MODDING TEAM   ---   https://plus.google.com/communities/115612726860884592519
