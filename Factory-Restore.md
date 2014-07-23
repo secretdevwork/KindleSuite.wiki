@@ -12,9 +12,13 @@
 * Enter the following commands:
 
 `adb shell su -c "chmod 777 /cache"`
+
 `adb shell su -c "rm -rf /data/*"`
+
 `adb push update.zip /cache`
+
 `adb shell su -c "echo --update_package=/cache/update.zip > /cache/recovery/command"`
+
 `adb reboot recovery`
 
 * The Restore Image is very large, so be patient as it will take awhile to push the zip to **/cache** 
