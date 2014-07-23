@@ -1,3 +1,15 @@
-Welcome to the **KindleSuite** wiki!
+**KS4.0 is currently under development. For a working earlier version see link below...**
 
+Welcome to the **KindleSuite** wiki!
 Here you will find guides and FAQ's on using The KindleSuite program.
+
+KindleSuite is a tool suite designed to collect all of the tools available for developing and modifying the 2013 Amazon Kindle Fire HD (7").
+
+KindleSuite includes the following features:
+* Root
+* Factory Restore
+* Backup&Restore /Data
+* Install ROM's
+* Install Gapps
+
+Find more info at https://plus.google.com/communities/115612726860884592519
