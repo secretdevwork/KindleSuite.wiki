@@ -3,6 +3,7 @@
 ####Required Files
 * [Android platform-tools](http://forum.xda-developers.com/showthread.php?t=2588979)
 * [KindleSuite](http://secretdevwork.github.io/KindleSuite/)
+
 ***
 
 ######Part One
@@ -14,6 +15,7 @@
 * In the CMD window, type the following:
 `adb devices` and hit enter
 * If the CMD window returns a serial number below `list of attached devices` proceed to **part 2**, otherwise proceed to **part 1(a)**
+
 ***
 
 ######Part One(a)
@@ -22,6 +24,7 @@
 * With the Kindle plugged in look for 'kindle' in the device manager, and under that option, right-click adb driver and select "update Driver"
 * In the pop-up window, select "browse", then "pick from list"
 * In the list that populates, look for and re-install the **ADB Composite Driver**
+
 ***
 
 ######Part Two
@@ -29,6 +32,7 @@
       `adb shell grep incremental /system/build.prop`
 * Look at the number to the right of the **=** This will be your FireOS version. Remember it or copy it somewhere easily accessible
       * example: `ro.build.version.incremental=11.3.2.2_user_322095420` the part that says **11.3.2.2**
+
 ***
 
 ######Part Three
@@ -66,6 +70,7 @@
 `adb shell /data/local/tmp/exploit -c "/data/local/tmp/rootme.sh"`
 
 * The final command will execute the Root Exploit. It will attempt multiple exploits, so don't fret if any of them fail (all but one in our case). Be patient and once the script is completed it will tell you.
+
 ***
 
 ######Part Six
@@ -85,5 +90,7 @@
 * Enter one final command
         
 `fastboot -i 0x1949 continue`
+
 ***
+
 ###### Congratulations! Your Kindle is now rooted!
