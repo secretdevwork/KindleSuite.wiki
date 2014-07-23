@@ -1,4 +1,4 @@
-**KS4.0 is currently under development. For a working earlier version see link below...**
+**KS4.0 is currently under development. For a working earlier version [**Download KS3**](http://dl.kfsowi.com/kindlesuite/KindleSuite.zip)**
 
 Welcome to the **KindleSuite** wiki!
 Here you will find guides and FAQ's on using The KindleSuite program.
@@ -14,7 +14,5 @@ KindleSuite includes the following features:
 * Backup&Restore /Data
 * Install ROM's
 * Install Gapps
-
-[**Download KS3**](http://dl.kfsowi.com/kindlesuite/KindleSuite.zip)
 
 Find more info on [Google+](https://plus.google.com/communities/115612726860884592519)
