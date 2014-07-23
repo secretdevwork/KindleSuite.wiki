@@ -1,5 +1,3 @@
-[*Back to KindleSuite*](http://secretdevwork.github.io/KindleSuite/)
-
 [**Home**](https://github.com/secretdevwork/KindleSuite/wiki/Home)
 
 [**Root**](https://github.com/secretdevwork/KindleSuite/wiki/Root)
