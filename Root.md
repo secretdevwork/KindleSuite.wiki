@@ -79,6 +79,7 @@
     `fastboot -i 0x1949 devices`
 
      * If you get no serial number,unplug the Kindle, hold the power button until the screen powers off, then plug back into the **fastboot** cable
+     * If you still have issues, try the **driver trick** (part 1(a) steps 2-5) again
 * enter the following command depending on your FireOS Version.
 
 | FireOS Version | Command           |
