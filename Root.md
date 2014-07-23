@@ -37,6 +37,7 @@
      `fastboot -i 0x1949 devices`
 * Similarly to part one, if `fastboot devices` lists a serial number, proceed to **part 4**
 * If `fastboot devices` does not list a serial number, repeat **part 1(a)** steps 2-5 then proceed to part 4
+
 *** 
 
 ######Part Four
