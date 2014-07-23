@@ -12,4 +12,6 @@ KindleSuite includes the following features:
 * Install ROM's
 * Install Gapps
 
+[**Download KS3**](http://dl.kfsowi.com/kindlesuite/KindleSuite.zip)
+
 Find more info at https://plus.google.com/communities/115612726860884592519
