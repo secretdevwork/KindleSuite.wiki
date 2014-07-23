@@ -5,6 +5,7 @@
 ***
 ######Part One
 
+* Power your Kindle **ON** and plug into **regular** cable
 * In a folder of your choosing, open CMD and issue the following:
 
 `adb wait-for-device backup -apk -shared -all -nosystem -f backup.ab`
