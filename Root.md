@@ -65,4 +65,26 @@
 
 `adb shell /data/local/tmp/exploit -c "/data/local/tmp/rootme.sh"`
 
-* The final command will execute the Root Exploit. It will attempt multiple exploits, so don't fret if any of them fail (all but one in our case). Be patient and once the script is completed it will reboot your Kindle and you will have root access!
+* The final command will execute the Root Exploit. It will attempt multiple exploits, so don't fret if any of them fail (all but one in our case). Be patient and once the script is completed it will tell you.
+
+***
+######Part Six
+
+* verify your Kindle is back in **fastboot** mode by entering
+
+    `fastboot -i 0x1949 devices`
+* enter the following command depending on your FireOS Version.
+
+| FireOS Version | Command           |
+| ------------- |:-------------:|
+| 11.3.1.0      | `fastboot -i 0x1949 continue` |
+| 11.3.2.1      | `fastboot -i 0x1949 flash boot resources\kernels\11321-boot.img` |
+| 11.3.2.2      | `fastboot -i 0x1949 flash boot resources\kernels\11322-boot.img` |
+| 11.3.2.3.2    | `fastboot -i 0x1949 flash boot resources\kernels\113232-boot.img` |
+| 11.3.2.4      | `fastboot -i 0x1949 flash boot resources\kernels\11324-boot.img` |
+
+* Enter one final command
+        
+`fastboot -i 0x1949 continue`
+***
+###### Congratulations! Your Kindle is now rooted!
