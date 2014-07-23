@@ -19,32 +19,50 @@
 
 * Download and install the Kindle ADB drivers [here](http://kindle-sdk.s3.amazonaws.com/2ba63011a73a0a0d0f35e001696677ec92a825cb.zip)
 * Open the Windows Device Manager
-* With the Kindle powered on and plugged in look for 'kindle' in the device manager, and under that option, right-click adb driver and select "update Driver"
+* With the Kindle plugged in look for 'kindle' in the device manager, and under that option, right-click adb driver and select "update Driver"
 * In the pop-up window, select "browse", then "pick from list"
 * In the list that populates, look for and re-install the **ADB Composite Driver**
 ***
 ######Part Two
 
-* Follow Part One steps 1-3 to open a CMD window inside the KindleSuite folder.
-* Power **off** your kindle and plug into PC with your **fastboot** cable
-* In CMD type the following:
-     `fastboot -i 0x1949 devices`
-* Similarly to part one, if `fastboot devices` lists a serial number, proceed to **part 3**
-* If `fastboot devices` does not list a serial number, repeat **part 1(a)** steps 2-5 then proceed to part 3
+* in CMD enter the following command:
+      `adb shell grep incremental /system/build.prop`
+* Look at the number to the right of the **=** This will be your FireOS version. Remember it or copy it somewhere easily accessible
+      * example: `ro.build.version.incremental=11.3.2.2_user_322095420` the part that says **11.3.2.2**
+
 ***
 ######Part Three
 
-* Power your kindle **off** and plug it into your PC with the **fastboot** cable
-* in CMD enter the following command:
-      `adb shell grep incremental /system/build.prop`
-* 
+* Power **off** your kindle and plug into PC with your **fastboot** cable
+* In CMD type the following:
+     `fastboot -i 0x1949 devices`
+* Similarly to part one, if `fastboot devices` lists a serial number, proceed to **part 4**
+* If `fastboot devices` does not list a serial number, repeat **part 1(a)** steps 2-5 then proceed to part 4
+*** 
 ######Part Four
 
-* Follow Part One steps 1-4 to open a CMD window inside the KindleSuite folder, and plug your Kindle in.
-* Enter the following commands, ensuring each one is successful before proceeding to the next.
+* Enter the following commands
+
+     `fastboot -i 0x1949 flash boot resources\kernels\11310.img`
+   
+     `fastboot -i 0x1949 continue`
+
+***
+######Part Five
+
+* Unplug your Kindle and plug it back in, leaving it on the **fastboot** screen
+
+* Enter the following commands, ensuring each one is successful before proceeding to the next. 
+     * If you have an issue here, try updating the driver again as described in part 1(a)
 
 `adb push .\resources\root\exploit /data/local/tmp`
 
 `adb push .\resources\root\su /data/local/tmp`
 
 `adb push .\resources\root\rootme.sh /data/local/tmp`
+
+`adb shell chmod 755 /data/local/tmp/*`
+
+`adb shell /data/local/tmp/exploit -c "/data/local/tmp/rootme.sh"`
+
+* The final command will execute the Root Exploit. It will attempt multiple exploits, so don't fret if any of them fail (all but one in our case). Be patient and once the script is completed it will reboot your Kindle and you will have root access!
