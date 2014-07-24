@@ -12,6 +12,7 @@
 * Open CMD and navigate to the KindleSuite folder
    * Alternatively, in Windows, open the KindleSuite folder, hold the *shift* key and right-click the empty space of the folder. Then select *open command prompt here*
 * Connect your Kindle to your PC ***make sure ADB debugging is enabled***
+    * In your Kindle's Device Settings
 * In the CMD window, type the following:
 `adb devices` and hit enter
 * If the CMD window returns a serial number below `list of attached devices` proceed to **part 2**, otherwise proceed to **part 1(a)**
