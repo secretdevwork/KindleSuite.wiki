@@ -11,3 +11,5 @@
 [**Appstore Switcher**](https://github.com/secretdevwork/KindleSuite/wiki/AppStore-Switcher)
 
 [**Install a ROM**](https://github.com/secretdevwork/KindleSuite/wiki/Install-a-ROM)
+
+[**F.A.Q**](https://github.com/secretdevwork/KindleSuite/wiki/F.A.Q)
