@@ -63,7 +63,6 @@ Ice ROM Alpha 2! Even though it is an Alpha, it is pretty stable and everything 
 6. Open the Xposed Installer; activate the framework and all modules 
 7. Done! Enjoy your Kindle! 
 
-**Need help installing? Contact our Installation Specialist: kyle@kfsowi.com **
 ***
 
 ####More to read
