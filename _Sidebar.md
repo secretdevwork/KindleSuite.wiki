@@ -10,6 +10,6 @@
 
 [**Appstore Switcher**](https://github.com/secretdevwork/KindleSuite/wiki/AppStore-Switcher)
 
-[**Install a ROM**](https://github.com/secretdevwork/KindleSuite/wiki/Install-a-ROM)
+[**Install Plasma ROM**](https://github.com/secretdevwork/KindleSuite/wiki/Install-Plasma-ROM)
 
 [**F.A.Q**](https://github.com/secretdevwork/KindleSuite/wiki/F.A.Q)
