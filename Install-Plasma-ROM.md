@@ -1,7 +1,6 @@
 #Installing the Plasma ROM (Ben Valle)
 ***
 ####Required Files
-* [Android platform-tools](http://forum.xda-developers.com/showthread.php?t=2588979)
 * [Plasma ROM](https://drive.google.com/file/d/0B0MtKyW31T-BYXRoS2hlY043Mlk/edit?usp=sharing)
 * [Terminal Emulator](https://docs.google.com/file/d/0B0MtKyW31T-BOE81UXNsYVl3dkk/edit?usp=docslist_api)
 
