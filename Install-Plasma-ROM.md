@@ -40,7 +40,6 @@ NOW IN BETA!
 ####Install 
 #####(I take no responsibility for bricked devices. It won't brick if you do this correctly, however)
 
-######Part One
 * Download and install the android tools in the above link
 * Download plasma_bx.IMG below ONTO YOUR KINDLE!!!
 * If not rooted, root the device. Its not that hard. Look at the guides in this community.
