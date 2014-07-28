@@ -12,4 +12,6 @@
 
 [**Install Plasma ROM**](https://github.com/secretdevwork/KindleSuite/wiki/Install-Plasma-ROM)
 
+[**Install Ice ROM**](https://github.com/secretdevwork/KindleSuite/wiki/Install-Ice-ROM)
+
 [**F.A.Q**](https://github.com/secretdevwork/KindleSuite/wiki/F.A.Q)
