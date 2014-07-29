@@ -2,8 +2,8 @@
 ***
 
 ####Screenshots
-![lockscreen screenshot unavailable](# "Plasma Lockscreen")  
-![launcher screenshot unavailable](# "Plasma Home Screen")
+![lockscreen screenshot unavailable](# "Ice Lockscreen")  
+![launcher screenshot unavailable](# "Ice Home Screen")
 
 ***
 
@@ -92,7 +92,7 @@ Open CMD and enter the following commands ***you can copy/paste with ctrl+c/ctrl
 
 * __If you are updating from a recent Ice, you are now done. Ignore the remaining steps__
 
-* When it finishes, (15 minutes max) it should automatically reboot. If this is the first time installing PLASMA, it will go to recovery where it asks to reset. Use the volume buttons to higlight factory reset and the power button to select. It will reboot to an upgrading screen, and then the setup. Set it up with your Google account.
+* When it finishes, (15 minutes max) it should automatically reboot. If this is the first time installing Ice, it will go to recovery where it asks to reset. Use the volume buttons to higlight factory reset and the power button to select. It will reboot to an upgrading screen, and then the setup. Set it up with your Google account.
 
 * After you set it up, __BEFORE YOU DO ANYTHING__ navigate to the UDN app. Its in the app drawer. If you do anything else, you will get stuck.
 
@@ -108,7 +108,7 @@ Open CMD and enter the following commands ***you can copy/paste with ctrl+c/ctrl
 
 ####More stuff you should read
 
-Note: You only have to wipe data when switching from a different ROM! Upgrading Ice does not require you to wipe your data! If you are upgrading from an older version of Ice, you can skip step 4.
+Note: You only have to wipe data when switching from a different ROM! Upgrading Ice does not require you to wipe your data! 
 
 WARNING: Only wipe data after flashing Ice. If you wipe before you flash, you may cause a bug with your internal storage that will prevent you from flashing Ice!
 
