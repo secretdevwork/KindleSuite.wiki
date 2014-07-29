@@ -14,4 +14,6 @@
 
 [**Install Ice ROM**](https://github.com/secretdevwork/KindleSuite/wiki/Install-Ice-ROM)
 
+[**Install HellFire ROM**](https://github.com/secretdevwork/KindleSuite/wiki/Install-HellFire-ROM)
+
 [**F.A.Q**](https://github.com/secretdevwork/KindleSuite/wiki/F.A.Q)
