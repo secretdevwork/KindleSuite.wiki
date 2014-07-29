@@ -9,7 +9,7 @@
 ***
 
 ####Required Files
-* [HellFire ROM](http://dl.kfsowi.com/roms/hellfire/latest/hellfire.img)
+* [HellFire ROM](http://dl.kfsowi.com/roms/hellfire/latest/hellfire.zip)
 * [Android Platform-Tools](http://forum.xda-developers.com/showthread.php?t=2588979)  
 
 ***
