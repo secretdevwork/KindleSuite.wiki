@@ -84,11 +84,11 @@ Open CMD and enter the following commands ***you can copy/paste with ctrl+c/ctrl
  
 * If this is the first install:
 
-``dd if=/sdcard/download/ice-a2.img of=/dev/block/mmcblk0p9 && reboot recovery``
+``dd if=/sdcard/ice-a2.img of=/dev/block/mmcblk0p9 && reboot recovery``
 
 * If you are updating from alpha 1:
 
-``dd if=/sdcard/download/ice-a2.img of=/dev/block/mmcblk0p9 && reboot``
+``dd if=/sdcard/ice-a2.img of=/dev/block/mmcblk0p9 && reboot``
 
 * __If you are updating from a recent Ice, you are now done. Ignore the remaining steps__
 
