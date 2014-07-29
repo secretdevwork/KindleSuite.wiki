@@ -1,4 +1,4 @@
-#Rooting the KFSOWI
+###Rooting the KFSOWI
 ***
 ####Required Files
 * [Android platform-tools](http://forum.xda-developers.com/showthread.php?t=2588979)
