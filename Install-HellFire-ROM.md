@@ -24,7 +24,7 @@
 
 * **PENDING**
 
-####Bugs (No deal breakers)
+####Bugs  
 * **PENDING**
 
 ####For the Future
