@@ -47,6 +47,8 @@ Open CMD and enter the following commands ***you can copy/paste with ctrl+c/ctrl
 
 ``fastboot -i 0x1949 continue``  
 
+* ***Enjoy HellFire!***
+
 *** 
 
 ######Method 2  
