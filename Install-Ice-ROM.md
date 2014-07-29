@@ -53,7 +53,7 @@ NOW IN BETA!
 * WiFi button in notification pulldown causes SystemUI to crash/restart and doesn't actually do anything -- Not much you can do... We will look into it. 
 * Help button in notification pulldown does nothing -- If you need the help button you probably shouldn't be flashing this. 
 * Status bar looks a bit bugged at times -- This is partially a side effect of Tablet UI fix, but it also has to do with the Kindle having a flat out stupid, broken SystemUI. 
-* Lock screen bar (for unlocking) is a bit hidden behind the edge of the screen -- This is a side effect of tablet UI fix. If you find the tab that is on the right edge of the screen, you can drag from the tab on that edge to unlock it. 
+* Lock screen bar (for unlocking) is a bit hidden behind the edge of the screen -- This is a side effect of tablet UI fix. If you swipe from the middle of the right edge of the screen to the left the screen will unlock
 * Lock screen has a plus button for adding widgets, but they don't actually work. 
 * Device Administrators don't seem to work -- We are looking into this and we will try to have a solution or workaround available as soon as possible! 
 * Facebook and possibly some other apps will not install -- If you copy a Facebook APK to /system/app, you can get it running. We know this is not optimal, but it is a workaround 
