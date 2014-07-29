@@ -4,7 +4,7 @@
 
 ####Index
 
-* [The CMD screen appears to be frozen?](#drivers)  
+* [The CMD screen appears to be frozen](#drivers)  
 * [The CMD is screen stuck on ***waiting-for-device***](#drivers)  
 * [My Kindle only says ***Booted Successfully***](#drivers)  
 * [My screen flips 180º when long-pressing home screen (Landscape mode)](#flipScreen)  
