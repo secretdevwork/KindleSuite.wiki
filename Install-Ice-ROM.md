@@ -9,13 +9,7 @@
 ***
 
 ####Description
-This is Ice, an Android ROM for the 2013 Amazon Kindle Fire HD (KFSOWI / Soho). It is based upon Amazon FireOS, and runs Android 4.2.2. 
 
-This software should NEVER be flashed on ANY device outside of the Amazon Kindle Fire HD (2013). Please make sure this is your device before proceeding. 
-
-This involves changing system files. This means it may permanently mess up your device, rendering it unusable. I do not take any responsibility should this occur. You are on your own. 
-
-Ice ROM Alpha 2! Even though it is an Alpha, it is pretty stable and everything seems to work! This is based on stock FireOS 11.3.2.2. Ice is designed to get as close to AOSP as we possibly can with the Kindle in it's current development state. It does everything in it's power to bring the cleanest Android experience possible to the Kindle. Ice is a great ROM for all purposes! 
 ***
 
 ####Features
@@ -35,7 +29,6 @@ Ice ROM Alpha 2! Even though it is an Alpha, it is pretty stable and everything 
 * Tablet UI Mod 
 
 **Think we should add a feature? Request it: colton@kfsowi.com**
-***
 
 ####Bugs
 * After selecting your language at first boot, it takes a long time to progress to the next screen -- Just wait a couple minutes. 
