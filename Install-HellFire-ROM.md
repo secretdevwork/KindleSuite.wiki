@@ -38,6 +38,7 @@
 * Download and unzip hellfire.zip (HellFire ROM)
 * If not rooted, [root the device](https://github.com/secretdevwork/KindleSuite/wiki/Root).
 * Power your Kindle **OFF** and plug it into your PC with your **FASTBOOT** cable.
+* ***Enjoy HellFire!***
 
 Open CMD and enter the following commands ***you can copy/paste with ctrl+c/ctrl+v***
 
