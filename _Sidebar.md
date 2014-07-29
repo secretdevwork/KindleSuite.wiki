@@ -10,7 +10,7 @@
 
 * [**Appstore Switcher**](https://github.com/secretdevwork/KindleSuite/wiki/AppStore-Switcher)
 
-* ROMS
+* **ROMS**
     * [**Install Plasma ROM**](https://github.com/secretdevwork/KindleSuite/wiki/Install-Plasma-ROM)  
     * [**Install Ice ROM**](https://github.com/secretdevwork/KindleSuite/wiki/Install-Ice-ROM)  
     * [**Install HellFire ROM**](https://github.com/secretdevwork/KindleSuite/wiki/Install-HellFire-ROM)
