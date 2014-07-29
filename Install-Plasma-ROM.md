@@ -5,10 +5,13 @@
 ![lockscreen](https://lh5.googleusercontent.com/-xQxD3kPT6pQ/U9ac72cO7gI/AAAAAAAAAXs/zRLSQtz1dsw/w468-h293-no/14+-+1 "Plasma Lockscreen")
 ![launcher](https://lh6.googleusercontent.com/-AqaiDqwAR94/U9ac70n0Z8I/AAAAAAAAAXw/7_SE8BNc5Co/s800/14+-+2 "Plasma Home Screen")
 
+***
+
 ####Required Files
 * [Plasma ROM](https://drive.google.com/file/d/0B0MtKyW31T-BYXRoS2hlY043Mlk/edit?usp=sharing)
 * [Terminal Emulator](https://docs.google.com/file/d/0B0MtKyW31T-BOE81UXNsYVl3dkk/edit?usp=docslist_api)
 * [Android Platform-Tools](http://forum.xda-developers.com/showthread.php?t=2588979)
+
 ***
 
 ####Description
