@@ -32,7 +32,7 @@ NOW IN BETA!
 * AOSP Settings 
 * AOSP Clock, Calendar, Email, Calculator, and Launcher 
 * Firefox Web Browser 
-* Open Superuser (pre-rooted!) 
+* Open-Source Superuser 
 * AOSP / Google Keyboard 
 * Google Play Store 
 * Google Plus 
