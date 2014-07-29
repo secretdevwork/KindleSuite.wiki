@@ -1,0 +1,1 @@
+<iframe src="http://webchat.freenode.net?channels=%23KFSOWI%2C%23KindleSuite&uio=d4" width="647" height="400"></iframe>
