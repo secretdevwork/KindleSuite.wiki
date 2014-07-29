@@ -4,9 +4,14 @@
 
 ####Index
 
+[The CMD screen appears to be frozen?](#drivers)  
+[The CMD is screen stuck on ***waiting-for-device***](#drivers)  
+[My Kindle only says ***Booted Successfully***](#drivers)  
+[My screen flips 180º when long-pressing home screen (Landscape mode)](#flipScreen)  
+
 ***
 
-######Driver Problem
+######<a name="drivers">Driver Problem</a>
 **Symptoms:**  
 * CMD is just sitting there
 * CMD is stuck on ***waiting-for-device***
@@ -31,5 +36,14 @@
 ![step 7](http://dl.kfsowi.com/howto_driver/7.PNG "Step 7")  
 ![step 8](http://dl.kfsowi.com/howto_driver/8.PNG "Step 8")  
 ![step 9](http://dl.kfsowi.com/howto_driver/9.PNG "Step 9")  
+
+***
+
+#####<a name="flipScreen"Screen flips 180º when long-pressing home screen (Landscape mode)
+
+**Solution:**
+
+This is an Amazon bug. The easiest option to solve this issue is to download a ***rotation control*** app.  
+We recommend [this one](https://play.google.com/store/apps/details?id=bong.android.androidlock)
 
 ***
