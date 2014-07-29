@@ -27,7 +27,7 @@
 * Find and select ***ADB Composite***  
 * Re-install this driver  
 
-* **Once this is done try the mod you attempting again and it should work**
+* **Once this is done try the mod you were attempting again and it should work**
 
 ![step 1](http://dl.kfsowi.com/howto_driver/1.PNG "Step 1")  
 ![step 2](http://dl.kfsowi.com/howto_driver/2.PNG "Step 2")  
