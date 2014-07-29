@@ -18,6 +18,14 @@
 * Find and select ***ADB Composite***  
 * Re-install this driver  
 
-![step one](http://dl.kfsowi.com/howto_driver/1.PNG "Step 1")
+![step 1](http://dl.kfsowi.com/howto_driver/1.PNG "Step 1")  
+![step 2](http://dl.kfsowi.com/howto_driver/2.PNG "Step 2")  
+![step 3](http://dl.kfsowi.com/howto_driver/3.PNG "Step 3")  
+![step 4](http://dl.kfsowi.com/howto_driver/4.PNG "Step 4")  
+![step 5](http://dl.kfsowi.com/howto_driver/5.PNG "Step 5")  
+![step 6](http://dl.kfsowi.com/howto_driver/6.PNG "Step 6")  
+![step 7](http://dl.kfsowi.com/howto_driver/7.PNG "Step 7")  
+![step 8](http://dl.kfsowi.com/howto_driver/8.PNG "Step 8")  
+![step 9](http://dl.kfsowi.com/howto_driver/9.PNG "Step 9")  
 
 ***
