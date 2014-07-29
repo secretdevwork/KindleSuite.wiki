@@ -4,14 +4,14 @@
 
 ####Index
 
-[The CMD screen appears to be frozen?](#drivers)  
-[The CMD is screen stuck on ***waiting-for-device***](#drivers)  
-[My Kindle only says ***Booted Successfully***](#drivers)  
-[My screen flips 180º when long-pressing home screen (Landscape mode)](#flipScreen)  
+* [The CMD screen appears to be frozen?](#drivers)  
+* [The CMD is screen stuck on ***waiting-for-device***](#drivers)  
+* [My Kindle only says ***Booted Successfully***](#drivers)  
+* [My screen flips 180º when long-pressing home screen (Landscape mode)](#flipScreen)  
 
 ***
 
-######<a name="drivers">Driver Problem</a>
+######<a name="drivers"></a>Driver Problem
 **Symptoms:**  
 * CMD is just sitting there
 * CMD is stuck on ***waiting-for-device***
@@ -39,7 +39,7 @@
 
 ***
 
-#####<a name="flipScreen"Screen flips 180º when long-pressing home screen (Landscape mode)
+#####<a name="flipScreen"></a>Screen flips 180º when long-pressing home screen (Landscape mode)
 
 **Solution:**
 
