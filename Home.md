@@ -1,4 +1,4 @@
-**KS4.0 is currently under development. For a working earlier version [**Download KS3**](http://dl.kfsowi.com/kindlesuite/KindleSuite.zip)**
+**KS4.0 is currently under development. KS3.3 is currently available**
 
 Welcome to the **KindleSuite** wiki!
 Here you will find guides and FAQ's on using The KindleSuite program.
