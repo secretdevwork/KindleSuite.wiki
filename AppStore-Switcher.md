@@ -8,5 +8,5 @@
 * Install Kindle Suite <3.3 and run the gapps installer. (Skip if you have already done it)
 * Install terminal emulator.  
 * Open terminal emulator and use the following commands:  
-*dlp* to check the current working appstore  
-*dlpc* to change the working appstore
+    * `dlp` to check the current working appstore  
+    * `dlpc` to change the working appstore
