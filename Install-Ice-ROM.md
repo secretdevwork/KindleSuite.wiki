@@ -22,7 +22,6 @@ This involves changing system files. This means it may permanently mess up your 
 
 Ice ROM Alpha 2! Even though it is an Alpha, it is pretty stable and everything seems to work! This is based on stock FireOS 11.3.2.2. Ice is designed to get as close to AOSP as we possibly can with the Kindle in it's current development state. It does everything in it's power to bring the cleanest Android experience possible to the Kindle. Ice is a great ROM for all purposes! 
 
-NOW IN BETA!
 ***
 
 ####Features
@@ -78,19 +77,15 @@ Open CMD and enter the following commands ***you can copy/paste with ctrl+c/ctrl
 
 ``adb push C:\path\to\ice-a2.img /sdcard/`` ***This will take ~5 minutes***
 
-``adb shell``
-
-``su`` 
- 
 * If this is the first install:
 
-``dd if=/sdcard/ice-a2.img of=/dev/block/mmcblk0p9 && reboot recovery``
+``adb shell su -c "dd if=/sdcard/ice-a2.img of=/dev/block/mmcblk0p9 && reboot recovery"``
 
 * If you are updating from alpha 1:
 
-``dd if=/sdcard/ice-a2.img of=/dev/block/mmcblk0p9 && reboot``
+``adb shell su -c "dd if=/sdcard/ice-a2.img of=/dev/block/mmcblk0p9 && reboot"``
 
-* __If you are updating from a recent Ice, you are now done. Ignore the remaining steps__
+* **If you are updating from a recent Ice, you are now done. Ignore the remaining steps**
 
 * When it finishes, (15 minutes max) it should automatically reboot. If this is the first time installing Ice, it will go to recovery where it asks to reset. Use the volume buttons to higlight factory reset and the power button to select. It will reboot to an upgrading screen, and then the setup. Set it up with your Google account.
 
