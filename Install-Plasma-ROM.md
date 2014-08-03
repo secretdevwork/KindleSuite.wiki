@@ -17,7 +17,6 @@
 This is ROM I have created for the Kindle Fire HD 2nd Generation. (KFSOWI)
 It is meant as a successor to Kindle-Water which I have discontinued because it can potentially fry your device.
 
-NOW IN BETA!
 ***
 
 ####Features
@@ -34,7 +33,7 @@ NOW IN BETA!
 * ___NO AMAZON STUFF___
 
 ####Bugs (No deal breakers)
-* The notification drawer is really bugged. Should not interfere with usagE
+* The notification drawer is really bugged. Should not interfere with usage
 * Says "My Kindle" in top left (My cohorts and I are working on it)
 * FireOS based
 
@@ -53,19 +52,15 @@ NOW IN BETA!
 * If not rooted, [root the device](https://github.com/secretdevwork/KindleSuite/wiki/Root).
 Open CMD and enter the following commands ***you can copy/paste with ctrl+c/ctrl+v***
 
-``adb push C:\path\to\plasma_bx.img /sdcard/`` ***This will take ~5 minutes***
-
-``adb shell``
-
-``su`` 
+``adb push C:\path\to\plasma_bx.img /sdcard/`` ***This will take ~5 minutes*** 
  
 * If this is the first install:
 
-``dd if=/sdcard/plasma_b2.img of=/dev/block/mmcblk0p9 && reboot recovery``
+``adb shell su -c "dd if=/sdcard/plasma_b2.img of=/dev/block/mmcblk0p9 && reboot recovery"``
 
 * If you are updating from Beta 1:
 
-``dd if=/sdcard/plasma_b2.img of=/dev/block/mmcblk0p9 && reboot``
+``adb shell su -c "dd if=/sdcard/plasma_b2.img of=/dev/block/mmcblk0p9 && reboot"``
 
 * __If you are updating froma recent PLASMA, you are now done. Ignore the remaining steps__
 
