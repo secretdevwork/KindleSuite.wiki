@@ -5,7 +5,7 @@ Hier findest du Anleitungen und Hilfestellungen zur Benutzung von KindleSuite.
   
 Die KindleSuite ist eine Programm-Sammlung, in der alle Tools, die ihr zum Modifizieren eures _Amazon Kindle Fire HD (7") 2013_ braucht, zusammen gefasst sind, um es euch möglichst einfach zu machen mit eurem Kindle zu experimentieren.
 
-KindleSuite bietet folgende Funktionen:
+Die KindleSuite bietet folgende Funktionen:
 
 * Sicherung & Wiederherstellung
 * Wiederherstellung des Auslieferungszustands
