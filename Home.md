@@ -6,4 +6,4 @@ Choose your language
 
 [English](https://github.com/secretdevwork/KindleSuite/wiki/english)
 
-[Deutsch](https://github.com/secretdevwork/KindleSuite/wiki/deutsch)
+[Deutsch (Die Übersetzungen sind noch nicht Vollständig)](https://github.com/secretdevwork/KindleSuite/wiki/deutsch)
