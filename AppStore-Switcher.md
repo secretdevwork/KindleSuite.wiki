@@ -1,4 +1,4 @@
-##Switch the working Appstore within a single command
+##Switch the working Appstore
 
 ######Required Files
 * [Terminal Emulator from Google Play](https://play.google.com/store/apps/details?id=jackpal.androidterm) OR [Terminal Emulator from Github] (http://jackpal.github.com/Android-Terminal-Emulator/downloads/Term.apk)
