@@ -2,7 +2,7 @@
 ***
 ####Required Files
 * [Android platform-tools](http://forum.xda-developers.com/showthread.php?t=2588979)
-* [KindleSuite](http://secretdevwork.github.io/KindleSuite/)
+* [KindleSuite](https://secretdevwork.github.io/KindleSuite/)
 
 ***
 
@@ -84,13 +84,13 @@
 * enter the following command depending on your FireOS Version.
 
 | FireOS Version | Command           |
-| ------------- |:-------------:|
-| 11.3.1.0      | `fastboot -i 0x1949 continue` |
-| 11.3.2.1      | `fastboot -i 0x1949 flash boot resources\kernels\11321.img` |
-| 11.3.2.2      | `fastboot -i 0x1949 flash boot resources\kernels\11322.img` |
-| 11.3.2.3.2    | `fastboot -i 0x1949 flash boot resources\kernels\113232.img` |
-| 11.3.2.4      | `fastboot -i 0x1949 flash boot resources\kernels\11324.img` |
-| 11.3.2.5      | `fastboot -i 0x1949 flash boot resources\kernels\11325.img` |
+| ----------|:-------------:|
+| 11.3.1.0  | `fastboot -i 0x1949 continue` |
+| 11.3.2.1  | `fastboot -i 0x1949 flash boot resources\boot\11321.img` |
+| 11.3.2.2  | `fastboot -i 0x1949 flash boot resources\boot\11322.img` |
+| 11.3.2.3.2| `fastboot -i 0x1949 flash boot resources\boot\113232.img` |
+| 11.3.2.4  | `fastboot -i 0x1949 flash boot resources\boot\11324.img` |
+| 11.3.2.5  | `fastboot -i 0x1949 flash boot resources\boot\11325.img` |
 
 * Enter one final command *unless your FireOS version is **11.3.1.0***
         
