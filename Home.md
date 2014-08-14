@@ -1,6 +1,6 @@
-**Welcome**
+##Welcome
 
-Choose your language
+######Choose your language
 
 ![](https://github.com/secretdevwork/KS3/blob/master/kindlesuite/resources/images/lang.png)
 
