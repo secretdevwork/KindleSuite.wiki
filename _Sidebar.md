@@ -1,5 +1,5 @@
-* [**Welcome**](https://github.com/secretdevwork/KindleSuite/wiki/Welcome)
-    * [**English**](https://github.com/secretdevwork/KindleSuite/wiki/Home)
+* [**Welcome**](https://github.com/secretdevwork/KindleSuite/wiki/Home)
+    * [**English**](https://github.com/secretdevwork/KindleSuite/wiki/english)
         * [**Backup data**](https://github.com/secretdevwork/KindleSuite/wiki/Backup-Data)
         * [**Factory restore**](https://github.com/secretdevwork/KindleSuite/wiki/Factory-Restore)
         * [**Root**](https://github.com/secretdevwork/KindleSuite/wiki/Root)
@@ -11,7 +11,7 @@
                 * [**HellFire**](https://github.com/secretdevwork/KindleSuite/wiki/Install-HellFire-ROM)
         * [**F.A.Q**](https://github.com/secretdevwork/KindleSuite/wiki/F.A.Q)
 
-    * [**Deutsch**](https://github.com/secretdevwork/KindleSuite/wiki/Home-de)
+    * [**Deutsch**](https://github.com/secretdevwork/KindleSuite/wiki/deutsch)
         * [**App Sicherung**](https://github.com/secretdevwork/KindleSuite/wiki/Backup-Data-de)
         * [**Werkszustand wiederherstellen**](https://github.com/secretdevwork/KindleSuite/wiki/Factory-Restore-de)
         * [**Rooten**](https://github.com/secretdevwork/KindleSuite/wiki/Root-de)
