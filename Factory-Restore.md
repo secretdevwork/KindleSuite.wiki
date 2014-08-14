@@ -1,6 +1,7 @@
 ###Factory Restoring the KFSOWI
 
-####Option 1 - Restore a functional device (for a softbricked device see Option 2)
+####Option 1 - Restore a functional device  
+(for a softbricked device see Option 2)
 
 ***
 
