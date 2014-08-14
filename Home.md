@@ -9,10 +9,10 @@ KindleSuite is a tool suite designed to collect all of the tools available for d
 
 KindleSuite includes the following features:
 
+* Backup & Restore Apps
 * Factory Restore
 * Root
 * Install Gapps
 * Install ROM's
-* Backup&Restore /Data
 
 Find more info on [Google+](https://plus.google.com/communities/115612726860884592519)
