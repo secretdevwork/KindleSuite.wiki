@@ -1,6 +1,6 @@
 * [**Welcome**](https://github.com/secretdevwork/KindleSuite/wiki/Home)
     * [**English**](https://github.com/secretdevwork/KindleSuite/wiki/english)
-        * [**Backup data**](https://github.com/secretdevwork/KindleSuite/wiki/Backup-Data)
+        * [**Backup Apps**](https://github.com/secretdevwork/KindleSuite/wiki/Backup-Data)
         * [**Factory restore**](https://github.com/secretdevwork/KindleSuite/wiki/Factory-Restore)
         * [**Root**](https://github.com/secretdevwork/KindleSuite/wiki/Root)
         * [**Install GApps**](https://github.com/secretdevwork/KindleSuite/wiki/Install-Gapps)
