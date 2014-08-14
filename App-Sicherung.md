@@ -1,6 +1,6 @@
 ###Sicherung und Wiederherstellung deiner Apps
 ***
-####Benötigte Dateien
+####Benötigte Dateien:
 * [Android Platform-Tools](http://forum.xda-developers.com/showthread.php?t=2588979)
 ***
 ######Schritt 1: die Sicherung
