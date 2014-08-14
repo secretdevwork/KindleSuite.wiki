@@ -1,9 +1,12 @@
-**KS4.0 is currently under development. KS3.3 is currently available**
+**Note: KS4 is currently under development. KS3.5 is currently available**
 
 Welcome to the **KindleSuite** wiki!
 Here you will find guides and FAQ's on using The KindleSuite program.
   
-All of these guides require ADB to function. The easiest way to get ADB up and running is to download the [Android platform-tools](http://forum.xda-developers.com/showthread.php?t=2588979). We recommend you do so before beginning anything else.
+All of these guides require ADB to function. 
+The easiest way to get ADB up and running is to download the 
+[Android platform-tools](http://forum.xda-developers.com/showthread.php?t=2588979).
+We recommend you do so before beginning anything else.
 
 KindleSuite is a tool suite designed to collect all of the tools available for developing and modifying the 2013 Amazon Kindle Fire HD (7") Into one User Interface to make things as easy as possible for power modders and new users.
 
