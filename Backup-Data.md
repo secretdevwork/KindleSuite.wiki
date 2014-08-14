@@ -1,4 +1,4 @@
-###Backing up your /Data
+###Backing up your Apps
 ***
 ####Required Files
 * [Android platform-tools](http://forum.xda-developers.com/showthread.php?t=2588979)
