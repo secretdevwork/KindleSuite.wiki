@@ -1,2 +1,2 @@
-Use KindleSuite
+Use KindleSuite  
 Manual guide coming Soon...
