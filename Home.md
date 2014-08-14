@@ -1,6 +1,6 @@
 **KindleSuite**
 
-Welcome to the KindleSuite wiki!
+Welcome to the KindleSuite wiki!  
 Here you will find guides and FAQ's on using The KindleSuite program.
   
 KindleSuite is a tool suite designed to collect all of the tools available for developing and modifying the 2013 Amazon Kindle Fire HD (7") into one User Interface to make things as easy as possible for power modders and new users.
