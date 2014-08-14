@@ -1,6 +1,6 @@
 ###Factory Restoring the KFSOWI
 
-####Restore a functional device (for a softbricked device see below)
+####Option 1 - Restore a functional device (for a softbricked device see Option 2)
 
 ***
 
@@ -34,10 +34,19 @@
 `adb reboot recovery`
 
 * The Restore Image is very large, so be patient as it will take awhile to push the zip to **/cache**  
-  
+
+* Done
+
+* If you want to factory reset your device (you can skip this part)  
+
+`adb wait-for-device`
+
+`adb reboot recovery`
+
+* Use the volume keys to choose factory reset and select it with the power key
   
 
-####Restore a device only booting into fastboot mode
+####Option 2 - Restore a device only booting into fastboot mode
 
 ***
 
@@ -45,6 +54,8 @@
 * [ADB Driver](http://kindle-sdk.s3.amazonaws.com/2ba63011a73a0a0d0f35e001696677ec92a825cb.zip)
 * [Android platform-tools](http://forum.xda-developers.com/showthread.php?t=2588979)
 * [Amazon Kindle Factory Image](https://s3.amazonaws.com/kindle-fire-updates/update-kindle-11.3.2.5_user_325001620.bin)
+* [Kernel](https://github.com/secretdevwork/KS3/raw/master/kindlesuite/resources/boot/11322-boot.img)
+* [Recovery](https://github.com/secretdevwork/KS3/raw/master/kindlesuite/resources/recovery/11322-recovery.img)
 * [GranPC's Minisystem](gmf.dabbleam.com/KFSOWI/minisystem_r2.img)
 * Fastboot cable
 
@@ -62,9 +73,9 @@
 _If your Kindle does not get detected in Fastboot mode, install this [driver](https://dl-ssl.google.com//android/repository/latest_usb_driver_windows.zip). You may need to use the device manager program._  
 _If your Kindle does get detected continue_
 
-`fastboot -i 0x1949 flash boot 11325-boot.img`
+`fastboot -i 0x1949 flash boot 11322-boot.img`
 
-`fastboot -i 0x1949 flash recovery 11325-recovery.img`
+`fastboot -i 0x1949 flash recovery 11322-recovery.img`
 
 `fastboot -i 0x1949 flash system minisystem.img`
 
@@ -95,3 +106,5 @@ _If your Kindle does get detected continue_
 `adb reboot recovery`
 
 * The Restore Image is very large, so be patient as it will take awhile to push the zip to **/cache**  
+
+* Done
