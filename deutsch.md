@@ -1,4 +1,4 @@
-**KindleSuite**
+##KindleSuite
 
 Willkommen in der KindleSuite Wiki!  
 Hier findest du Anleitungen und Hilfestellungen zur Benutzung der KindleSuite.
@@ -15,6 +15,7 @@ Die KindleSuite bietet folgende Funktionen:
 
 Mehr Infos findest du auf [Google+](https://plus.google.com/communities/115612726860884592519)
 
-***
+---
 _Alle diese Anleitungen benötigen die Android Debug Bridge (ADB) auf dem Kindle aktiviert (Einstellung-Gerät-ADB) und auf deinem PC installiert. Die einfachste Möglichkeit die ADB zu installieren und zum Laufen zu bringen findet ihr [hier](http://forum.xda-developers.com/showthread.php?t=2588979)._
-***
+
+---
