@@ -3,6 +3,7 @@
 ####Benötigte Dateien:
 * [Android Platform-Tools](http://forum.xda-developers.com/showthread.php?t=2588979)
 ***
+
 ######Schritt 1: die Sicherung
 
 * Schalte deinen Kindle ein und schließe ihn nun mit dem normalen USB-Kabel (das was Amazon mitgeliefert hat) an deinen Computer an.
