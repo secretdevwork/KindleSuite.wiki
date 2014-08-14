@@ -3,7 +3,7 @@
         * [**Backup data**](https://github.com/secretdevwork/KindleSuite/wiki/Backup-Data)
         * [**Factory restore**](https://github.com/secretdevwork/KindleSuite/wiki/Factory-Restore)
         * [**Root**](https://github.com/secretdevwork/KindleSuite/wiki/Root)
-        * [**Install Gapps**](https://github.com/secretdevwork/KindleSuite/wiki/Install-Gapps)
+        * [**Install GApps**](https://github.com/secretdevwork/KindleSuite/wiki/Install-Gapps)
         * [**Appstore Switcher guide**](https://github.com/secretdevwork/KindleSuite/wiki/AppStore-Switcher)
         * **Custom roms**  
                 * [**Plasma**](https://github.com/secretdevwork/KindleSuite/wiki/Install-Plasma-ROM)  
@@ -12,10 +12,10 @@
         * [**F.A.Q**](https://github.com/secretdevwork/KindleSuite/wiki/F.A.Q)
 
     * [**Deutsch**](https://github.com/secretdevwork/KindleSuite/wiki/deutsch)
-        * [**App Sicherung**](https://github.com/secretdevwork/KindleSuite/wiki/Backup-Data-de)
-        * [**Werkszustand wiederherstellen**](https://github.com/secretdevwork/KindleSuite/wiki/Factory-Restore-de)
+        * [**Daten Sicherung**](https://github.com/secretdevwork/KindleSuite/wiki/Backup-Data-de)
+        * [**Auslieferungszustand wiederherstellen**](https://github.com/secretdevwork/KindleSuite/wiki/Factory-Restore-de)
         * [**Rooten**](https://github.com/secretdevwork/KindleSuite/wiki/Root-de)
-        * [**Gapps Installation**](https://github.com/secretdevwork/KindleSuite/wiki/Install-Gapps-de)
+        * [**GApps Installation**](https://github.com/secretdevwork/KindleSuite/wiki/Install-Gapps-de)
         * [**Anleitung zum Appstore Switcher**](https://github.com/secretdevwork/KindleSuite/wiki/AppStore-Switcher-de)
         * **Modifizierte Roms**  
                 * [**Plasma**](https://github.com/secretdevwork/KindleSuite/wiki/Install-Plasma-ROM-de)  
