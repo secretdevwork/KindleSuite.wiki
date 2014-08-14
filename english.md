@@ -18,5 +18,5 @@ KindleSuite includes the following features:
 Find more info on [Google+](https://plus.google.com/communities/115612726860884592519)
 
 ***
-_All of these guides require Android Debug Bridge (ADB) activated on your Kindle and installed on your pc. The easiest way to get ADB up and running is to download it [here](http://forum.xda-developers.com/showthread.php?t=2588979)._
+_All of these guides require Android Debug Bridge (ADB) activated on your Kindle (Settings-Device-ADB) and installed on your pc. The easiest way to get ADB up and running is to download it [here](http://forum.xda-developers.com/showthread.php?t=2588979)._
 ***
