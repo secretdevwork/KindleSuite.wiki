@@ -5,8 +5,7 @@
 ***
 ######Schritt 1: die Sicherung
 
-* Schalte deinen Kindle ein und stelle sicher, dass die ADB-Option aktiviert ist (zu finden in den Kindle-Einstellungen unter dem Punkt 'Gerät').
-* Schließe ihn nun mit dem normalen USB-Kabel (das was Amazon mitgeliefert hat) an deinen Computer an.
+* Schalte deinen Kindle ein und schließe ihn nun mit dem normalen USB-Kabel (das was Amazon mitgeliefert hat) an deinen Computer an.
 * Leg jetzt den Ordner an, in dem du das Backup speichern möchtest oder, falls schon geschehen, gehe in selbigen und starte die Kommandozeile von hier aus (Shift + Rechtsklick in den Ordner und dann auf Eingabeaufforderung von hier aus starten).
 * Gebe nun folgenden Befehl ein:  
 `adb wait-for-device backup -apk -shared -all -nosystem -f backup.ab`
