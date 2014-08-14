@@ -3,20 +3,18 @@
 Willkommen in der KindleSuite Wiki!  
 Hier findest du Anleitungen und Hilfestellungen zur Benutzung von KindleSuite.
   
-KindleSuite is a tool suite designed to collect all of the tools available for  
-developing and modifying the _Amazon Kindle Fire HD (7") 2013_ into one  
-User Interface to make things as easy as possible for endusers.
+Die KindleSuite ist eine Programm-Sammlung, in der alle Tools, die ihr zum Modifizieren eures _Amazon Kindle Fire HD (7") 2013_ braucht, zusammen gefasst sind, um es euch möglichst einfach zu machen mit eurem Kindle zu experimentieren.
 
 KindleSuite bietet folgende Funktionen:
 
-* Backup & Restore Apps
-* Factory Restore
+* Sicherung & Wiederherstellung
+* Wiederherstellung des Auslieferungszustands
 * Root
-* Install Gapps
-* Install ROM's
+* Installieren der GApps
+* Installieren von ROM's
 
-Find more info on [Google+](https://plus.google.com/communities/115612726860884592519)
+Mehr Infos findest du auf [Google+](https://plus.google.com/communities/115612726860884592519)
 
 ***
-_All of these guides require Android Debug Bridge (ADB). The easiest way to get ADB up and running is to download it [here](http://forum.xda-developers.com/showthread.php?t=2588979)._
+_Alle diese Anleitungen benötigen die Android Debug Bridge (ADB). Die einfachste Möglichkeit die ADB zu installieren und zum Laufen zu bringen findet ihr [hier](http://forum.xda-developers.com/showthread.php?t=2588979)._
 ***
