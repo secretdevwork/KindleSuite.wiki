@@ -1,12 +1,12 @@
-###Rooting the KFSOWI
-***
-####Required Files
+##Rooting the KFSOWI
+
+######Required Files
 * [Android platform-tools](http://forum.xda-developers.com/showthread.php?t=2588979)
 * [KindleSuite](https://secretdevwork.github.io/KindleSuite/)
 
-***
+---
 
-######Part One
+#####Part One
 * Download and install the android tools in the above link
 * Download and unzip Kindlesuite to a convenient location
 * Open CMD and navigate to the KindleSuite folder
@@ -19,7 +19,7 @@
 
 ***
 
-######Part One(a)
+#####Part One(a)
 * Download and install the Kindle ADB drivers [here](http://kindle-sdk.s3.amazonaws.com/2ba63011a73a0a0d0f35e001696677ec92a825cb.zip)
 * Open the Windows Device Manager
 * With the Kindle plugged in look for 'kindle' in the device manager, and under that option, right-click adb driver and select "update Driver"
@@ -28,57 +28,50 @@
 
 ***
 
-######Part Two
-* in CMD enter the following command:
-      `adb shell grep incremental /system/build.prop`
-* Look at the number to the right of the **=** This will be your FireOS version. Remember it or copy it somewhere easily accessible
-      * example: `ro.build.version.incremental=11.3.2.2_user_322095420` the part that says **11.3.2.2**
+#####Part Two
+* in CMD enter the following command:  
+`adb shell grep incremental /system/build.prop`
+
+* Look at the number to the right of the **=** This will be your FireOS version. Remember it or copy it somewhere easily accessible example:  
+`ro.build.version.incremental=11.3.2.2_user_322095420`  
+the part that says **11.3.2.2**
 
 ***
 
-######Part Three
+#####Part Three
 * Power **off** your kindle and plug into PC with your **fastboot** cable
-* In CMD type the following:
-     `fastboot -i 0x1949 devices`
+* In CMD type the following:  
+`fastboot -i 0x1949 devices`
 * Similarly to part one, if `fastboot devices` lists a serial number, proceed to **part 4**
 * If `fastboot devices` does not list a serial number, repeat **part 1(a)** steps 2-5 then proceed to part 4
 
 *** 
 
-######Part Four
-* Enter the following commands
-
-     `fastboot -i 0x1949 flash boot resources\kernels\11310.img`
-   
+#####Part Four
+* Enter the following commands  
+     `fastboot -i 0x1949 flash boot resources\kernels\11310.img`  
      `fastboot -i 0x1949 continue`
 
 ***
 
-######Part Five
+#####Part Five
 * Unplug your Kindle and plug it back in, leaving it on the **fastboot** screen
 
 * Enter the following commands, ensuring each one is successful before proceeding to the next. 
-     * If you have an issue here, try updating the driver again as described in part 1(a)
-
-`adb push .\resources\root\exploit /data/local/tmp`
-
-`adb push .\resources\root\su /data/local/tmp`
-
-`adb push .\resources\root\rootme.sh /data/local/tmp`
-
-`adb shell chmod 755 /data/local/tmp/*`
-
-`adb shell /data/local/tmp/exploit -c "/data/local/tmp/rootme.sh"`
+     * If you have an issue here, try updating the driver again as described in part 1(a)  
+`adb push .\resources\root\exploit /data/local/tmp`  
+`adb push .\resources\root\su /data/local/tmp`  
+`adb push .\resources\root\rootme.sh /data/local/tmp`  
+`adb shell chmod 755 /data/local/tmp/*`  
+`adb shell /data/local/tmp/exploit -c "/data/local/tmp/rootme.sh"`  
 
 * The final command will execute the Root Exploit. It will attempt multiple exploits, so don't fret if any of them fail (all but one in our case). Be patient and once the script is completed it will tell you.
 
 ***
 
-######Part Six
-* verify your Kindle is back in **fastboot** mode by entering
-
+#####Part Six
+* verify your Kindle is back in **fastboot** mode by entering  
     `fastboot -i 0x1949 devices`
-
      * If you get no serial number,unplug the Kindle, hold the power button until the screen powers off, then plug back into the **fastboot** cable
      * If you still have issues, try the **driver trick** (part 1(a) steps 2-5) again
 * enter the following command depending on your FireOS Version.
@@ -92,10 +85,9 @@
 | 11.3.2.4  | `fastboot -i 0x1949 flash boot resources\boot\11324.img` |
 | 11.3.2.5  | `fastboot -i 0x1949 flash boot resources\boot\11325.img` |
 
-* Enter one final command *unless your FireOS version is **11.3.1.0***
-        
+* Enter one final command *unless your FireOS version is **11.3.1.0**  
 `fastboot -i 0x1949 continue`
 
 ***
 
-###### Congratulations! Your Kindle is now rooted!
+#### Congratulations! Your Kindle is now rooted!
