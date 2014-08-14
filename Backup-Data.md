@@ -3,6 +3,7 @@
 ####Required Files
 * [Android platform-tools](http://forum.xda-developers.com/showthread.php?t=2588979)
 ***
+
 ######Part One: Backup
 
 * Power your Kindle **ON** and plug into **regular** cable
