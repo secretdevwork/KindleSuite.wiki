@@ -1,6 +1,6 @@
 **KindleSuite**
 
-Welcome to the KindleSuite wiki!  
+Willkommen in der KindleSuite Wiki!  
 Here you will find guides and FAQ's on using the KindleSuite program.
   
 KindleSuite is a tool suite designed to collect all of the tools available for  
