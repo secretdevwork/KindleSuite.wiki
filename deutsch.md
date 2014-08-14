@@ -1,13 +1,13 @@
 **KindleSuite**
 
 Willkommen in der KindleSuite Wiki!  
-Here you will find guides and FAQ's on using the KindleSuite program.
+Hier findest du Anleitungen und Hilfestellungen zur Benutzung von KindleSuite.
   
 KindleSuite is a tool suite designed to collect all of the tools available for  
 developing and modifying the _Amazon Kindle Fire HD (7") 2013_ into one  
 User Interface to make things as easy as possible for endusers.
 
-KindleSuite includes the following features:
+KindleSuite bietet folgende Funktionen:
 
 * Backup & Restore Apps
 * Factory Restore
