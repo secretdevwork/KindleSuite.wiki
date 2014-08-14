@@ -12,7 +12,7 @@
         * [**F.A.Q**](https://github.com/secretdevwork/KindleSuite/wiki/F.A.Q)
 
     * [**Deutsch**](https://github.com/secretdevwork/KindleSuite/wiki/deutsch)
-        * [**Daten Sicherung**](https://github.com/secretdevwork/KindleSuite/wiki/Backup-Data-de)
+        * [**App Sicherung**](https://github.com/secretdevwork/KindleSuite/wiki/Backup-Data-de)
         * [**Auslieferungszustand wiederherstellen**](https://github.com/secretdevwork/KindleSuite/wiki/Factory-Restore-de)
         * [**Rooten**](https://github.com/secretdevwork/KindleSuite/wiki/Root-de)
         * [**GApps Installation**](https://github.com/secretdevwork/KindleSuite/wiki/Install-Gapps-de)
