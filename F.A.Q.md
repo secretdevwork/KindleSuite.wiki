@@ -1,6 +1,6 @@
-###Frequently Asked Questions
+##Frequently Asked Questions
 
-***
+
 
 ####Index
 
@@ -9,7 +9,7 @@
 * [My Kindle only says ***Booted Successfully***](#drivers)  
 * [My screen flips 180º when long-pressing home screen (Landscape mode)](#flipScreen)  
 
-***
+---
 
 ######<a name="drivers"></a>Driver Problem
 **Symptoms:**  
