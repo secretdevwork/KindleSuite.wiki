@@ -2,7 +2,7 @@
 
 Choose your language
 
-![](https://drive.google.com/file/d/0BzMN8TKm1tOybURfMEttM3ctZkU/edit?usp=sharing)
+![](https://github.com/secretdevwork/KS3/edit/master/kindlesuite/resources/images/chat-27591.svg)
 
 [English](https://github.com/secretdevwork/KindleSuite/wiki/english)
 
