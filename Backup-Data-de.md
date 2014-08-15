@@ -1,5 +1,5 @@
 ##Sicherung und Wiederherstellung deiner Apps
-
+[Back to startpage](https://github.com/secretdevwork/KindleSuite/wiki/deutsch)
 ####Index
 
 * [Sicherung deiner Apps (terminal)](#backup)  
