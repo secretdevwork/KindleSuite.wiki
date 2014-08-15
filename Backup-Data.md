@@ -1,7 +1,7 @@
-##Backing up your Apps
-[Back to startpage](https://github.com/secretdevwork/KindleSuite/wiki/english)
+##Backup and restore your Apps
+[Back to startpage](https://github.com/secretdevwork/KindleSuite/wiki/english)  
 ####Index
-
+`Backup your Apps before a factory restore to safe your app data`
 * [Backup (terminal)](#backup)  
 * [Restore (terminal)](#restore)  
 
