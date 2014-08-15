@@ -1,5 +1,5 @@
 ##Appstore Switcher
-[Back to startpage](https://github.com/secretdevwork/KindleSuite/wiki/deutsch)
+[Zurück zur Startseite](https://github.com/secretdevwork/KindleSuite/wiki/deutsch)
 ####Index
 
 * [Install Appstore Switcher with KindleSuite (GUI)](#ks)  
