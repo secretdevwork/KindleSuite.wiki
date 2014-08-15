@@ -1,8 +1,25 @@
 ##Factory Restoring the KFSOWI
 
-####Option 1 - Restore a functional device
-_(for a softbricked device see Option 2)_  
-_(if your device stops at a red triangle see Option 3)_
+####Index
+
+* [Restore with KindleSuite (GUI)](#ks)  
+* [Restore a functional device (terminal)](#restore)  
+* [Restore a device only booting into fastboot mode (terminal)](#reset)  
+* [Restore a device stopping with red triangle during restore (terminal)](#softbrick)  
+
+***
+####<a name="ks"></a>Restore with KindleSuite (GUI)  
+######Required Files
+* [KindleSuite](https://secretdevwork.github.io/KindleSuite/)  
+
+---
+
+* Restore guide is in work, but its quit easy, just follow the gui for now
+
+**Done**
+
+***
+####<a name="restore"></a>Restore a functional device (terminal)  
 ######Required Files
 * [ADB Driver](http://kindle-sdk.s3.amazonaws.com/2ba63011a73a0a0d0f35e001696677ec92a825cb.zip)
 * [Android platform-tools](http://forum.xda-developers.com/showthread.php?t=2588979)
@@ -41,7 +58,7 @@ _You can skip the next part_
 ***
 
 
-####Option 2 - Restore a device only booting into fastboot mode
+####<a name="reset"></a>Restore a device only booting into fastboot mode  (terminal)
 
 ######Required Files
 * [ADB Driver](http://kindle-sdk.s3.amazonaws.com/2ba63011a73a0a0d0f35e001696677ec92a825cb.zip)
@@ -91,8 +108,7 @@ _If your Kindle does get detected continue_
 
 ***
 
-####Option 3 - Restore a device only booting into fastboot mode but stopping with red triangle
-_(Note: try "Option 2" first)_
+####<a name="softbrick"></a>Restore a device stopping with red triangle during restore (terminal)  
 
 ######Required Files
 * [ADB Driver](http://kindle-sdk.s3.amazonaws.com/2ba63011a73a0a0d0f35e001696677ec92a825cb.zip)
