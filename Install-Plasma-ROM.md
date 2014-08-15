@@ -1,4 +1,5 @@
 ###Installing the Plasma ROM (Ben Valle)
+[Back to startpage](https://github.com/secretdevwork/KindleSuite/wiki/english)
 ***
 
 ####Screenshots
