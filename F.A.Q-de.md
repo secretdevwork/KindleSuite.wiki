@@ -1,6 +1,6 @@
-###Frequently Asked Questions
+##Frequently Asked Questions
 
-***
+
 
 ####Index
 
@@ -9,15 +9,15 @@
 * [My Kindle only says ***Booted Successfully***](#drivers)  
 * [My screen flips 180º when long-pressing home screen (Landscape mode)](#flipScreen)  
 
-***
+---
 
-######<a name="drivers"></a>Driver Problem
-**Symptoms:**  
+#####<a name="drivers"></a>Driver Problem
+######Symptoms:  
 * CMD is just sitting there
 * CMD is stuck on ***waiting-for-device***
 * My Kindle is stuck on the ***Booted Successfully*** screen
 
-**Solution:**  
+######Solution:  
 * Open the Windows Device Manager with the Kindle plugged in  
 * Find ***Kindle*** in the device list  
 * Right-Click ***ADB Driver*** (beneath Kindle)  
@@ -43,7 +43,7 @@
 
 #####<a name="flipScreen"></a>Screen flips 180º when long-pressing home screen (Landscape mode)
 
-**Solution:**
+######Solution:
 
 This is an Amazon bug. The easiest option to solve this issue is to download a ***rotation control*** app.  
 We recommend [this one](https://play.google.com/store/apps/details?id=bong.android.androidlock)
