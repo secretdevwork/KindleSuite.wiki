@@ -62,7 +62,6 @@ _You can skip the next part_
 * [Kernel](https://github.com/secretdevwork/KS3/raw/master/kindlesuite/resources/boot/11322-boot.img)
 * [Recovery](https://github.com/secretdevwork/KS3/raw/master/kindlesuite/resources/recovery/11322-recovery.img)
 * [GranPC's Minisystem](gmf.dabbleam.com/KFSOWI/minisystem_r2.img)
-* Fastboot cable
 
 ---
 
@@ -110,7 +109,6 @@ _If your Kindle does get detected continue_
 * [Kernel](https://github.com/secretdevwork/KS3/raw/master/kindlesuite/resources/boot/11322-boot.img)
 * [Recovery](https://github.com/secretdevwork/KS3/raw/master/kindlesuite/resources/recovery/11322-recovery.img)
 * [GranPC's Minisystem](gmf.dabbleam.com/KFSOWI/minisystem_r2.img)
-* Fastboot cable
 
 ---
 
