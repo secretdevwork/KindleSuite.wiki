@@ -3,9 +3,11 @@
 Welcome to the KindleSuite wiki!  
 Here you will find guides and FAQ's on using the KindleSuite program.
   
-KindleSuite is a tool suite designed to collect all of the tools available for  
+KindleSuite is a tool suite for Windows designed to collect all of the tools available for  
 developing and modifying the _Amazon Kindle Fire HD (7") 2013_ into one  
 User Interface to make things as easy as possible for endusers.
+
+![](https://github.com/secretdevwork/KS3/raw/master/kindlesuite/resources/images/bg2.png)
 
 KindleSuite includes the following features:
 
@@ -15,9 +17,6 @@ KindleSuite includes the following features:
 * Install Gapps
 * Install ROM's
 
+For Unix/Mac please take a look the guides
+
 Find more info on [Google+](https://plus.google.com/communities/115612726860884592519)
-
----
-_All of these guides require Android Debug Bridge (ADB) activated on your Kindle (Settings-Device-ADB) and installed on your pc. The easiest way to get ADB up and running is to download it [here](http://forum.xda-developers.com/showthread.php?t=2588979)._
-
----
