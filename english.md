@@ -20,3 +20,13 @@ _You need to have Android Debuging Bridge (ADB) activated, installed and working
 * Do not forget to install the [ADB Driver](http://kindle-sdk.s3.amazonaws.com/2ba63011a73a0a0d0f35e001696677ec92a825cb.zip)
 
 ---
+
+####Index
+
+[Backup Apps](https://github.com/secretdevwork/KindleSuite/wiki/Backup-Data)  
+[Factory restore](https://github.com/secretdevwork/KindleSuite/wiki/Factory-Restore)  
+[Root](https://github.com/secretdevwork/KindleSuite/wiki/Root)  
+[Install Gapps](https://github.com/secretdevwork/KindleSuite/wiki/Install-Gapps)  
+[Appstore Switcher](https://github.com/secretdevwork/KindleSuite/wiki/AppStore-Switcher)  
+
+[F.A.Q](https://github.com/secretdevwork/KindleSuite/wiki/F.A.Q)  
