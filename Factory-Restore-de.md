@@ -1,5 +1,5 @@
 ##Factory Restoring the KFSOWI
-
+[Back to startpage](https://github.com/secretdevwork/KindleSuite/wiki/deutsch)
 ####Index
 
 * [Restore with KindleSuite (GUI)](#ks)  
