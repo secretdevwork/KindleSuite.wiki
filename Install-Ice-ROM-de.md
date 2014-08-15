@@ -1,4 +1,5 @@
 ###Installing the Ice ROM (Colton DRG)
+[Back to startpage](https://github.com/secretdevwork/KindleSuite/wiki/deutsch)
 ***
 
 ####Screenshots
@@ -106,4 +107,3 @@ Open CMD and enter the following commands ***you can copy/paste with ctrl+c/ctrl
 Note: You only have to wipe data when switching from a different ROM! Upgrading Ice does not require you to wipe your data! 
 
 WARNING: Only wipe data after flashing Ice. If you wipe before you flash, you may cause a bug with your internal storage that will prevent you from flashing Ice!
-
