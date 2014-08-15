@@ -1,5 +1,5 @@
 ##Rooting the KFSOWI
-
+[Back to startpage](https://github.com/secretdevwork/KindleSuite/wiki/english)
 ####Index
 
 * [Root with KindleSuite (GUI)](#ks)  
