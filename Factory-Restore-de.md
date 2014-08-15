@@ -1,7 +1,7 @@
 ##Factory Restoring the KFSOWI
 [Zurück zur Startseite](https://github.com/secretdevwork/KindleSuite/wiki/deutsch)
 ####Index
-
+`Stelle dein Kindle wiederher um Probleme zu lösen oder um das letzte Update zu installieren`
 * [Restore with KindleSuite (GUI)](#ks)  
 * [Restore a functional device (terminal)](#restore)  
 * [Restore a device only booting into fastboot mode (terminal)](#reset)  
