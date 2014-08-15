@@ -1,7 +1,7 @@
 ##Appstore Switcher
 [Back to startpage](https://github.com/secretdevwork/KindleSuite/wiki/english)
 ####Index
-
+`Appstore Switcher allows you to switch between Google Playstore and Amazon Store on stock rom`
 * [Install Appstore Switcher with KindleSuite (GUI)](#ks)  
 * [Install Appstore Switcher (terminal)](#dlpc)  
 * [Switch the working Appstore (terminal)](#commands)  
