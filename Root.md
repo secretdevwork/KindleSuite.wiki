@@ -1,7 +1,23 @@
 ##Rooting the KFSOWI
 
+####Index
+
+* [Root with KindleSuite (GUI)](#ks)  
+* [Root (terminal)](#root)  
+
+***
+####<a name="ks"></a>Root with KindleSuite (GUI)  
 ######Required Files
-* [Android platform-tools](http://forum.xda-developers.com/showthread.php?t=2588979)
+* [KindleSuite](https://secretdevwork.github.io/KindleSuite/)
+
+---
+
+* root guide is in work, but its quit easy, just follow the gui for now
+
+**Done**
+***
+####<a name="root"></a>Root (terminal)  
+######Required Files
 * [KindleSuite](https://secretdevwork.github.io/KindleSuite/)
 
 ---
@@ -17,7 +33,7 @@
 `adb devices` and hit enter
 * If the CMD window returns a serial number below `list of attached devices` proceed to **part 2**, otherwise proceed to **part 1(a)**
 
-***
+---
 
 #####Part One(a)
 * Download and install the Kindle ADB drivers [here](http://kindle-sdk.s3.amazonaws.com/2ba63011a73a0a0d0f35e001696677ec92a825cb.zip)
@@ -26,7 +42,7 @@
 * In the pop-up window, select "browse", then "pick from list"
 * In the list that populates, look for and re-install the **ADB Composite Driver**
 
-***
+---
 
 #####Part Two
 * in CMD enter the following command:  
@@ -36,7 +52,7 @@
 `ro.build.version.incremental=11.3.2.2_user_322095420`  
 the part that says **11.3.2.2**
 
-***
+---
 
 #####Part Three
 * Power **off** your kindle and plug into PC with your **fastboot** cable
@@ -45,14 +61,14 @@ the part that says **11.3.2.2**
 * Similarly to part one, if `fastboot devices` lists a serial number, proceed to **part 4**
 * If `fastboot devices` does not list a serial number, repeat **part 1(a)** steps 2-5 then proceed to part 4
 
-*** 
+---
 
 #####Part Four
 * Enter the following commands  
      `fastboot -i 0x1949 flash boot resources\kernels\11310.img`  
      `fastboot -i 0x1949 continue`
 
-***
+---
 
 #####Part Five
 * Unplug your Kindle and plug it back in, leaving it on the **fastboot** screen
@@ -67,7 +83,7 @@ the part that says **11.3.2.2**
 
 * The final command will execute the Root Exploit. It will attempt multiple exploits, so don't fret if any of them fail (all but one in our case). Be patient and once the script is completed it will tell you.
 
-***
+---
 
 #####Part Six
 * verify your Kindle is back in **fastboot** mode by entering  
@@ -88,6 +104,5 @@ the part that says **11.3.2.2**
 * Enter one final command *unless your FireOS version is **11.3.1.0**  
 `fastboot -i 0x1949 continue`
 
-***
-
-#### Congratulations! Your Kindle is now rooted!
+**Done**
+##### Congratulations! Your Kindle is now rooted!
