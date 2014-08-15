@@ -17,7 +17,6 @@ _You need to have Android Debuging Bridge (ADB) activated, installed and working
 
 * On your Kindle go to Systemsettings - Device - ADB  
 * For your PC download [Android platform-tools](http://forum.xda-developers.com/showthread.php?t=2588979) and install it
-
 * Do not forget to install the [ADB Driver](http://kindle-sdk.s3.amazonaws.com/2ba63011a73a0a0d0f35e001696677ec92a825cb.zip)
 
 ---
