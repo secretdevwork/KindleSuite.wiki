@@ -24,9 +24,9 @@ _You need to have Android Debuging Bridge (ADB) activated, installed and working
 ####Index
 
 [Backup Apps](https://github.com/secretdevwork/KindleSuite/wiki/Backup-Data)  
-[Factory restore](https://github.com/secretdevwork/KindleSuite/wiki/Factory-Restore)  
-[Root](https://github.com/secretdevwork/KindleSuite/wiki/Root)  
+[Factory restore your device](https://github.com/secretdevwork/KindleSuite/wiki/Factory-Restore)  
+[Root your device](https://github.com/secretdevwork/KindleSuite/wiki/Root)  
 [Install Gapps](https://github.com/secretdevwork/KindleSuite/wiki/Install-Gapps)  
-[Appstore Switcher](https://github.com/secretdevwork/KindleSuite/wiki/AppStore-Switcher)  
-[Custom Roms](https://github.com/secretdevwork/KindleSuite/wiki/ROMS)  
+[Install Appstore Switcher](https://github.com/secretdevwork/KindleSuite/wiki/AppStore-Switcher)  
+[Install custom ROMS](https://github.com/secretdevwork/KindleSuite/wiki/ROMS)  
 [F.A.Q](https://github.com/secretdevwork/KindleSuite/wiki/F.A.Q)  
