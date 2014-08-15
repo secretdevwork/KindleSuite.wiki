@@ -1,5 +1,5 @@
 ##Frequently Asked Questions
-
+[Back to startpage](https://github.com/secretdevwork/KindleSuite/wiki/english)
 
 
 ####Index
