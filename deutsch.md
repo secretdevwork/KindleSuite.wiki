@@ -11,7 +11,7 @@ Mehr Hilfe in unserer [Community](https://plus.google.com/communities/1156127268
 
 ---
 
-#####Befor du Anfängst!
+#####Bevor du Anfängst!
 
 _Du brauchst Android Debuging Bridge (ADB) aktiviert, installiert and und funktionstüchtig_  
 
