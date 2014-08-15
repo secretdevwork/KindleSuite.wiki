@@ -20,4 +20,3 @@ _You need to have Android Debuging Bridge (ADB) activated, installed and working
 * Do not forget to install the [ADB Driver](http://kindle-sdk.s3.amazonaws.com/2ba63011a73a0a0d0f35e001696677ec92a825cb.zip)
 
 ---
-If you want to translate the guides into your language let us know in the [community](https://plus.google.com/communities/115612726860884592519).
