@@ -1,4 +1,5 @@
 ##Install Gapps
+[Back to startpage](https://github.com/secretdevwork/KindleSuite/wiki/deutsch)
 ####Index
 
 * [Install Gapps with KindleSuite (GUI)](#ks)  
