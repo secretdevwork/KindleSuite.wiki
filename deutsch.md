@@ -11,9 +11,9 @@ Mehr Hilfe in unserer [Community](https://plus.google.com/communities/1156127268
 
 ---
 
-#####Bevor du Anfängst!
+#####Bevor du anfängst!
 
-_Du brauchst Android Debuging Bridge (ADB) aktiviert, installiert and und funktionstüchtig_  
+_Du brauchst Android Debuging Bridge (ADB) aktiviert, installiert und funktionstüchtig_  
 
 * Auf deinem Kindle gehe zu Systemeinstellungen - Gerät - ADB  
 * Für deinen PC lade [Android platform-tools](http://forum.xda-developers.com/showthread.php?t=2588979) herunter und installiere es
