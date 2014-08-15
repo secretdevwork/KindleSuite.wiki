@@ -6,7 +6,7 @@
 * [Restore (terminal)](#restore)  
 
 ***
-#####<a name="backup"></a>Backup
+#####<a name="backup"></a>Backup (terminal)
 
 * Power your Kindle **ON** and plug into **regular** cable
 * In a folder of your choosing, open CMD and issue the following:  
@@ -16,7 +16,7 @@
 * Likewise to restore open CMD in the folder containing backup.ab and enter the following command:  
 `adb restore backup.ab`
 
-#####<a name="restore"></a>Restore
+#####<a name="restore"></a>Restore (terminal)
 
 * For the restore open CMD within the folder of your backup and run the following:  
 `adb restore backup.ab`
