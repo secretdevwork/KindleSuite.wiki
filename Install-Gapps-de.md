@@ -1,3 +1,4 @@
+##Install Gapps
 ####Index
 
 * [Install Gapps with KindleSuite (GUI)](#ks)  
