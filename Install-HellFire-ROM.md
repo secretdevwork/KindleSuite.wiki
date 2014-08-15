@@ -1,4 +1,5 @@
 ###Installing the HellFire ROM (Darian Branum)
+[Back to startpage](https://github.com/secretdevwork/KindleSuite/wiki/english)
 ***
 
 ####Screenshots
