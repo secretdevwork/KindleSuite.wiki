@@ -1,5 +1,5 @@
 ##Backing up your Apps
-
+[Back to startpage](https://github.com/secretdevwork/KindleSuite/wiki/english)
 ####Index
 
 * [Backup (terminal)](#backup)  
