@@ -2,7 +2,7 @@
 
 #####Willkommen in unserer Wiki!  
 
-* Hier findest du  **KindleSuite**  
+* Hier findest du die **KindleSuite** Komplettlösung  
 * Schritt für Schritt Anleitungen für das "Kindle Fire HD 7" (2013)"  
 
 
