@@ -1,21 +1,22 @@
-##KindleSuite
+##KFSOWI wiki
 
-Willkommen in der KindleSuite Wiki!  
-Hier findest du Anleitungen und Hilfestellungen zur Benutzung der KindleSuite.
-  
-Die KindleSuite ist eine Programm-Sammlung, in der alle Tools, die ihr zum Modifizieren eures _Amazon Kindle Fire HD (7") 2013_ braucht, zusammen gefasst sind, um es euch möglichst einfach zu machen mit eurem Kindle zu experimentieren.
+#####Willkommen in unserer Wiki!  
 
-Die KindleSuite bietet folgende Funktionen:
+* Hier findest du  **KindleSuite**  
+* Schritt für Schritt Anleitungen für das "Kindle Fire HD 7" (2013)"  
 
-* Sicherung & Wiederherstellung
-* Wiederherstellung des Auslieferungszustands
-* Root
-* Installieren der GApps
-* Installieren von ROM's
 
-Mehr Infos findest du auf [Google+](https://plus.google.com/communities/115612726860884592519)
+Mehr Infos über [KindleSuite](https://secretdevwork.github.io/KindleSuite/)  
+Mehr Hilfe in unserer [Community](https://plus.google.com/communities/115612726860884592519)  
 
 ---
-_Alle diese Anleitungen benötigen die Android Debug Bridge (ADB) auf dem Kindle aktiviert (Einstellung-Gerät-ADB) und auf deinem PC installiert. Die einfachste Möglichkeit die ADB zu installieren und zum Laufen zu bringen findet ihr [hier](http://forum.xda-developers.com/showthread.php?t=2588979)._
+
+#####Befor du Anfängst!
+
+_Du brauchst Android Debuging Bridge (ADB) aktiviert, installiert and und funktionstüchtig_  
+
+* Auf deinem Kindle gehe zu Systemeinstellungen - Gerät - ADB  
+* Für deinen PC lade [Android platform-tools](http://forum.xda-developers.com/showthread.php?t=2588979) herunter und installiere es
+* Vergiss nicht den [ADB Treiber](http://kindle-sdk.s3.amazonaws.com/2ba63011a73a0a0d0f35e001696677ec92a825cb.zip) zu installieren  
 
 ---
