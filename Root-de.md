@@ -1,7 +1,7 @@
 ##Rooting the KFSOWI
 [Zurück zur Startseite](https://github.com/secretdevwork/KindleSuite/wiki/deutsch)
 ####Index
-
+`Root your device to gain complete access`
 * [Root with KindleSuite (GUI)](#ks)  
 * [Root (terminal)](#root)  
 
