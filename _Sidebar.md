@@ -5,7 +5,7 @@
         * [**Root**](https://github.com/secretdevwork/KindleSuite/wiki/Root)
         * [**Install Gapps**](https://github.com/secretdevwork/KindleSuite/wiki/Install-Gapps)
         * [**Appstore Switcher guide**](https://github.com/secretdevwork/KindleSuite/wiki/AppStore-Switcher)
-        * **Custom roms**  
+        * [**Custom ROMS**](https://github.com/secretdevwork/KindleSuite/wiki/ROMS)  
                 * [**Plasma**](https://github.com/secretdevwork/KindleSuite/wiki/Install-Plasma-ROM)  
                 * [**Ice**](https://github.com/secretdevwork/KindleSuite/wiki/Install-Ice-ROM)  
                 * [**HellFire**](https://github.com/secretdevwork/KindleSuite/wiki/Install-HellFire-ROM)
