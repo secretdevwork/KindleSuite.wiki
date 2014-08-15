@@ -17,8 +17,8 @@ _Du brauchst Android Debuging Bridge (ADB) aktiviert, installiert and und funkti
 
 * Auf deinem Kindle gehe zu Systemeinstellungen - Gerät - ADB  
 * Für deinen PC lade [Android platform-tools](http://forum.xda-developers.com/showthread.php?t=2588979) herunter und installiere es
-* Vergiss nicht den [ADB Treiber](http://kindle-sdk.s3.amazonaws.com/2ba63011a73a0a0d0f35e001696677ec92a825cb.zip) zu installieren  
-
+* Installiere deinen [Geräte Treiber](http://kindle-sdk.s3.amazonaws.com/2ba63011a73a0a0d0f35e001696677ec92a825cb.zip)  
+* Du brauchst ein [Fastboot Kabel](https://plus.google.com/+IvoDamjanovic/posts/axui9DLA2yr)
 ---
 
 ####Index
