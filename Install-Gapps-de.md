@@ -1,7 +1,7 @@
 ##Install Gapps
 [Zurück zur Startseite](https://github.com/secretdevwork/KindleSuite/wiki/deutsch)
 ####Index
-
+`You need Gapps for functional Google services`
 * [Install Gapps with KindleSuite (GUI)](#ks)  
 * [Install Gapps (terminal)](#gapps)  
 
