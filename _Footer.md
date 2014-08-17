@@ -1,1 +1,1 @@
-(c)2014 secretdevwork   ---   https://plus.google.com/communities/115612726860884592519
+(c)2014 secretdevwork
