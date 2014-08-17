@@ -1,11 +1,11 @@
-##Factory Restoring the KFSOWI
+##Auslieferungszustand des Kindle wiederherstellen
 [Zurück zur Startseite](https://github.com/secretdevwork/KindleSuite/wiki/deutsch)
 ####Index
 `Stelle dein Kindle wiederher um Probleme zu lösen oder um das letzte Update zu installieren`
-* [Restore with KindleSuite (GUI)](#ks)  
-* [Restore a functional device (terminal)](#restore)  
-* [Restore a device only booting into fastboot mode (terminal)](#reset)  
-* [Restore a device stopping with red triangle during restore (terminal)](#softbrick)  
+* [Wiederherstellung mit der KindleSuite (GUI)](#ks)  
+* [Wiederherstellung eines funktionierenden Kindles (terminal)](#restore)  
+* [Wiederherstellung eines Kindles, der nur noch in den Fastboot Modus hochfährt (terminal)](#reset)  
+* [Wiederherstellung eines Kindles mit rotem Dreieck (terminal)](#softbrick)  
 
 ***
 ####<a name="ks"></a>Restore with KindleSuite (GUI)  
