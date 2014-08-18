@@ -42,7 +42,7 @@
 ---
 
 * Install terminal emulator  
-* Use this commands in terminal emulator  
+* Use these commands in terminal emulator  
 Check current working Appstore  
 `dlp`  
 Switch Appstores  
