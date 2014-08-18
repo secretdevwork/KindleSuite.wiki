@@ -62,7 +62,8 @@ _You can skip the next part_
 * [Amazon Kindle Factory Image](https://s3.amazonaws.com/kindle-fire-updates/update-kindle-11.3.2.5_user_325001620.bin)
 * [Kernel](https://github.com/secretdevwork/KS3/raw/master/kindlesuite/resources/boot/11322-boot.img)
 * [Recovery](https://github.com/secretdevwork/KS3/raw/master/kindlesuite/resources/recovery/11322-recovery.img)
-* [GranPC's Minisystem](https://gmf.dabbleam.com/KFSOWI/minisystem_r2.img)
+* [GranPC's Minisystem](https://gmf.dabbleam.com/KFSOWI/minisystem_r2.img)  
+* Fastboot cable  
 
 ---
 
@@ -109,7 +110,8 @@ _If your Kindle does get detected continue_
 * [Amazon Kindle Factory Image 11.3.2.5](https://s3.amazonaws.com/kindle-fire-updates/update-kindle-11.3.2.5_user_325001620.bin)
 * [Kernel](https://github.com/secretdevwork/KS3/raw/master/kindlesuite/resources/boot/11322-boot.img)
 * [Recovery](https://github.com/secretdevwork/KS3/raw/master/kindlesuite/resources/recovery/11322-recovery.img)
-* [GranPC's Minisystem](https://gmf.dabbleam.com/KFSOWI/minisystem_r2.img)
+* [GranPC's Minisystem](https://gmf.dabbleam.com/KFSOWI/minisystem_r2.img)  
+* Fastboot cable  
 
 ---
 
