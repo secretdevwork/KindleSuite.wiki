@@ -14,7 +14,7 @@
 
 ---
 
-* Connect your Kindle with ADb enabled
+* Connect your Kindle with ADB enabled
 * Open KindleSuite  
 ![](https://github.com/secretdevwork/stuff/blob/master/screens/Main.jpg)  
 * Choose Gapps  
