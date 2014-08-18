@@ -1,6 +1,5 @@
 ##Sicherung und Wiederherstellung deiner Apps
-[Zurück zur Startseite](https://github.com/secretdevwork/KindleSuite/wiki/deutsch)  
-![](https://github.com/secretdevwork/stuff/blob/master/pics/attentionDE.png)
+[Zurück zur Startseite](https://github.com/secretdevwork/KindleSuite/wiki/deutsch)
 ####Index
 `Sichere deine Apps vor einer Wiederherstellung des Auslieferungszustand um deine App Daten zu sichern`
 * [Sicherung deiner Apps (terminal)](#backup)  
