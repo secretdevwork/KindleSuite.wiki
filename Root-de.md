@@ -9,7 +9,8 @@
 ***
 ####<a name="ks"></a>Root with KindleSuite (GUI)  
 ######Required Files
-* [KindleSuite](https://secretdevwork.github.io/KindleSuite/)
+* [KindleSuite](https://secretdevwork.github.io/KindleSuite/)  
+* Fastboot Kabel  
 
 ---
 
@@ -19,7 +20,8 @@
 ***
 ####<a name="root"></a>Root (terminal)  
 ######Required Files
-* [KindleSuite](https://secretdevwork.github.io/KindleSuite/)
+* [KindleSuite](https://secretdevwork.github.io/KindleSuite/)  
+* Fastboot Kabel  
 
 ---
 
