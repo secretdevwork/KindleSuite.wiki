@@ -1,5 +1,5 @@
 ##Factory Restoring the KFSOWI
-[Back to startpage](https://github.com/secretdevwork/KindleSuite/wiki/english)
+[Back to startpage](https://github.com/secretdevwork/KindleSuite/wiki/english)  
 ![](https://github.com/secretdevwork/stuff/blob/master/pics/attentionEN.png)
 ####Index
 `Restore your Kindle to solve problems or to install the latest update`
