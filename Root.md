@@ -14,7 +14,17 @@
 
 ---
 
-* root guide is in work, but its quit easy, just follow the gui for now
+* Connect your Kindle with ADb enabled
+* Open KindleSuite  
+![](https://github.com/secretdevwork/stuff/blob/master/screens/Main.jpg)  
+* Choose Root  
+![](https://github.com/secretdevwork/stuff/blob/master/screens/MainRoot.jpg)  
+* Choose your current FireOS version. You can check the version by going to Systemsettings - Device - Systemupdates on your Kindle  
+![](https://github.com/secretdevwork/stuff/blob/master/screens/Root%201.jpg)  
+* Windows or your security software may ask you for confirmation, choose run/accept  
+![](https://github.com/secretdevwork/stuff/blob/master/screens/Root%202-1.jpg)  
+* Wait until the script finished  
+![](https://github.com/secretdevwork/stuff/blob/master/screens/Root%203.jpg)  
 
 **Done**
 ***
