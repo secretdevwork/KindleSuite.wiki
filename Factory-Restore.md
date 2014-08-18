@@ -15,7 +15,17 @@
 
 ---
 
-* Restore guide is in work, but its quit easy, just follow the gui for now
+* Connect your Kindle with ADb enabled
+* Open KindleSuite  
+![](https://github.com/secretdevwork/stuff/blob/master/screens/Main.jpg)  
+* Choose Restore  
+![](https://github.com/secretdevwork/stuff/blob/master/screens/MainRestore.jpg)  
+* Choose Restore .....  
+![](https://github.com/secretdevwork/stuff/blob/master/screens/Restore%201.jpg)  
+* Windows or your security software may ask you for confirmation, choose run/accept  
+![](https://github.com/secretdevwork/stuff/blob/master/screens/Restore%202.jpg)  
+* Wait until the script finished  
+![](https://github.com/secretdevwork/stuff/blob/master/screens/Restore%203.jpg)  
 
 **Done**
 
