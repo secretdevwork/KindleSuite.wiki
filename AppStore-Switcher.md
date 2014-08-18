@@ -14,7 +14,17 @@
 
 ---
 
-* Install Kindle Suite 3.3+ and run the gapps installer.  
+* Connect your Kindle with ADb enabled
+* Open KindleSuite  
+![](https://github.com/secretdevwork/stuff/blob/master/screens/Main.jpg)  
+* Choose Gapps  
+![](https://github.com/secretdevwork/stuff/blob/master/screens/MainGapps.jpg)  
+* Choose Gapps and DLPC  
+![](https://github.com/secretdevwork/stuff/blob/master/screens/Gapps%201.jpg)  
+* Windows or your security software may ask you for confirmation, choose run/accept  
+![](https://github.com/secretdevwork/stuff/blob/master/screens/Gapps%202.jpg)  
+* Wait until the script finished  
+![](https://github.com/secretdevwork/stuff/blob/master/screens/Gapps%203.jpg)  
 
 **Done**
 ***
