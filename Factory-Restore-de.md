@@ -1,5 +1,6 @@
 ##Auslieferungszustand des Kindle wiederherstellen
-[Zurück zur Startseite](https://github.com/secretdevwork/KindleSuite/wiki/deutsch)
+[Zurück zur Startseite](https://github.com/secretdevwork/KindleSuite/wiki/deutsch)  
+![](https://github.com/secretdevwork/stuff/blob/master/pics/attentionDE.png)
 ####Index
 `Stelle dein Kindle wiederher um Probleme zu lösen oder um das letzte Update zu installieren`
 * [Wiederherstellung mit der KindleSuite (GUI)](#ks)  
