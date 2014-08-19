@@ -9,14 +9,18 @@ MORE INFORMATIONS ABOUT THE TERMS AND CONDITIONS [HERE](https://creativecommons.
 
 1. The paper, documents and pictures in our wiki are provided as defined above.  
 
-2. The KindleSuite software is provided by [GPL V3](https://www.gnu.org/licenses/gpl.html).  
+2. The KindleSuite software is provided and protected by [GPL V3](https://www.gnu.org/licenses/gpl.html).  
 
 3. Weblinks leading to external domains and the content saved on those servers are provided and protected by their owner/owners and their license/licenses.  
 
-4. The name KindleSuite is not copyright protected by us.
+4. Kernel images saved in our repository are provided by Amazon and protected by their [license](http://www.amazon.com/gp/help/customer/display.html?nodeId=200203720).  
 
-5. GranPC's Minisystem is provided by GranPC. [Email](gran.pc@gmail.com).
+5. Recovery images saved in our repository are provided by Amazon (Lab126) and Texas Instruments Incorporated and protected by their licenses. [Amazon license](http://www.amazon.com/gp/help/customer/display.html/ref=footer_cou/189-5314461-1951918?ie=UTF8&nodeId=508088) ; [Texas instruments Incorporated license](http://www.ti.com/corp/docs/legal/termsofuse.shtml)
 
-6. Amazon Kindle Fire HD system restore imgages are provided by Amazon and their [license](http://www.amazon.com/gp/help/customer/display.html/ref=footer_cou/189-5314461-1951918?ie=UTF8&nodeId=508088).
+6. The name KindleSuite is not copyright protected by us.
 
-7. We are not responsible for damaged devices. Every user of our guides and/or software agrees that we will not be held responsible for any damages arising from the usage of it.  
+7. GranPC's Minisystem is provided and protected by GranPC. [Email](gran.pc@gmail.com).
+
+8. Amazon Kindle Fire HD system restore imgages are provided by Amazon and protected by their [license](http://www.amazon.com/gp/help/customer/display.html/ref=footer_cou/189-5314461-1951918?ie=UTF8&nodeId=508088).
+
+9. We are not responsible for damaged devices. Every user of our guides and/or software agrees that we will not be held responsible for any damages arising from the usage of it.  
