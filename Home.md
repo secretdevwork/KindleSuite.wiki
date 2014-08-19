@@ -11,4 +11,4 @@
 ---
 If you want to translate the guides into your language let us know in the [community](https://plus.google.com/communities/115612726860884592519).
 
-[License notice](https://github.com/secretdevwork/KindleSuite/wiki/license)
+[License](https://github.com/secretdevwork/KindleSuite/wiki/license)
