@@ -17,10 +17,8 @@ MORE INFORMATIONS ABOUT THE TERMS AND CONDITIONS [HERE](https://creativecommons.
 
 5. Recovery images saved in our repository are provided by Amazon (Lab126) and Texas Instruments Incorporated and protected by their licenses. [Amazon license](http://www.amazon.com/gp/help/customer/display.html/ref=footer_cou/189-5314461-1951918?ie=UTF8&nodeId=508088) ; [Texas instruments Incorporated license](http://www.ti.com/corp/docs/legal/termsofuse.shtml)
 
-6. The name KindleSuite is not copyright protected by us.
+6. GranPC's Minisystem is provided and protected by GranPC. [Email](gran.pc@gmail.com).
 
-7. GranPC's Minisystem is provided and protected by GranPC. [Email](gran.pc@gmail.com).
+7. Amazon Kindle Fire HD system restore imgages are provided by Amazon and protected by their [license](http://www.amazon.com/gp/help/customer/display.html/ref=footer_cou/189-5314461-1951918?ie=UTF8&nodeId=508088).
 
-8. Amazon Kindle Fire HD system restore imgages are provided by Amazon and protected by their [license](http://www.amazon.com/gp/help/customer/display.html/ref=footer_cou/189-5314461-1951918?ie=UTF8&nodeId=508088).
-
-9. We are not responsible for damaged devices. Every user of our guides and/or software agrees that we will not be held responsible for any damages arising from the usage of it.  
+8. We are not responsible for damaged devices. Every user of our guides and/or software agrees that we will not be held responsible for any damages arising from the usage of it.  
